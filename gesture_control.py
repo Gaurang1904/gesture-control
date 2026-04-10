@@ -25,7 +25,7 @@ from ui import draw_status_panel
 from ui import setup_preview_window
 
 
-def build_hand_landmarker() -> HandLandmarker:
+def build_hand_landmarker():
     options = HandLandmarkerOptions(
         base_options=BaseOptions(model_asset_path=str(MODEL_PATH)),
         running_mode=RunningMode.VIDEO,
