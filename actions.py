@@ -1,4 +1,5 @@
 import pyautogui
+from pyautogui import FailSafeException
 
 
 class MouseController:
@@ -23,3 +24,12 @@ class MouseController:
 
     def scroll(self, amount: int) -> None:
         pyautogui.scroll(amount)
+
+    def volume_up(self) -> None:
+        pyautogui.press('volumeup')
+
+    def volume_down(self) -> None:
+        pyautogui.press('volumedown')
+
+    def play_pause(self) -> None:
+        pyautogui.press('playpause')
